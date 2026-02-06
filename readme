@@ -1,0 +1,53 @@
+📊 Customer Segmentation using K-Means & Flask
+
+This project performs customer segmentation using the Mall Customers dataset and visualizes clusters through a Flask web application.
+
+🔹 Features
+
+Data cleaning & scaling
+
+Elbow method for optimal K
+
+K-Means clustering
+
+Cluster visualization
+
+Customer profiling
+
+Flask-based web interface
+
+🔹 Tech Stack
+
+Python
+
+Pandas, Scikit-learn
+
+Matplotlib, Seaborn
+
+Flask
+
+🔹 Dataset
+
+Mall Customers Dataset (Kaggle)
+
+🔹 How to Run
+pip install -r requirements.txt
+python app.py
+
+Open browser:
+
+http://127.0.0.1:5000/
+🔹 Output
+
+Cluster visualization
+
+Cluster-wise average Age, Income & Spending Score
+
+Segmented customer data
+
+🔹 Use Case
+
+Helps businesses understand customer behavior and design targeted marketing strategies.
+
+👨‍💻 Author: M Nauman Gokboru
+📌 Project Type: Machine Learning + Web App
